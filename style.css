@@ -1,0 +1,46 @@
+#text{
+    color: black;
+text-align:center;
+font-size: 67;
+
+ font-weight: bold;
+}
+#btn{
+    background-color: white;
+    text-align: center;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    margin-left: 50%;
+    margin-right: 50%;
+    border-radius: 50%;
+    font-size: 30px;
+}
+#btn:hover{
+    background-color: darkgoldenrod;
+}
+body{
+align-items: center;
+}
+#background{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+#btn2{
+    border: none;
+    background: none;
+    width: 67px;
+    height: 67px;
+    font-size: 67px;
+    
+
+    
+}
+span{
+    margin-left: 55px;
+}
